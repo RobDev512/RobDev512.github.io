@@ -294,7 +294,7 @@
         "IPv4"
       ],
       "status": "development",
-      "statusDetail": "v1.3.1 publicada y validada; siguiente etapa v1.4.0 Optimizer Update",
+      "statusDetail": "v1.3.1 publicada y validada; siguiente etapa v1.4.0 Compiler Update (optimización y código objeto)",
       "visibility": "private",
       "description": "Lenguaje específico de dominio para redes IPv4 y VLSM con análisis léxico, sintáctico y semántico, y código intermedio mediante generación, ejecución y comprobación de triplos.",
       "featured": false,
