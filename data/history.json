@@ -405,6 +405,30 @@
         }
       ],
       "precision": "day"
+    },
+    {
+      "id": "tecnet-v1-4-0",
+      "date": "2026-12-05",
+      "sequence": 10,
+      "type": "release",
+      "projectId": "tecnet-finder",
+      "title": "TecNet Finder v1.4.0 · Compiler Update",
+      "summary": "Cierre funcional de las Unidades 3 y 4: optimización local de triplos, código objeto x86-64 COFF AMD64, NASM 3.02 integrado y 914 pruebas automatizadas aprobadas en Windows.",
+      "version": "v1.4.0",
+      "featured": true,
+      "links": [
+        {
+          "label": "Ver proyecto",
+          "url": "./projects/tecnet-finder/",
+          "external": false
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/RobDev512/TecNet-Finder/releases/tag/v1.4.0",
+          "external": true
+        }
+      ],
+      "precision": "day"
     }
   ]
 }
