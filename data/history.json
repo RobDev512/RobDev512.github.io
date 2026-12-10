@@ -437,7 +437,7 @@
       "type": "release",
       "projectId": "tecnet-finder",
       "title": "TecNet Finder v1.4.1 · Native Execution Update",
-      "summary": "Ejecución nativa del código objeto x86-64, resultados VLSM, ejecución externa y 1018 pruebas aprobadas.",
+      "summary": "Ejecución nativa x86-64, resultados VLSM, ensamblador completo para SASM y 1026 pruebas aprobadas.",
       "version": "v1.4.1",
       "featured": true,
       "links": [

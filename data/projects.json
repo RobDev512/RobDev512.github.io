@@ -294,7 +294,7 @@
         "IPv4"
       ],
       "status": "development",
-      "statusDetail": "v1.4.1 Native Execution Update publicada; siguiente etapa v1.4.2 Components & Setup Update",
+      "statusDetail": "v1.4.1 Native Execution Update publicada y revisada para SASM; siguiente etapa v1.4.2 Components & Setup Update",
       "visibility": "private",
       "description": "DSL de redes IPv4/VLSM con análisis léxico, sintáctico y semántico, triplos, optimización local, código objeto x86-64 y ejecución nativa.",
       "featured": false,
