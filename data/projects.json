@@ -294,9 +294,9 @@
         "IPv4"
       ],
       "status": "development",
-      "statusDetail": "v1.4.0 Compiler Update publicada; siguiente etapa v1.4.1 Components & Setup Update",
+      "statusDetail": "v1.4.1 Native Execution Update publicada; siguiente etapa v1.4.2 Components & Setup Update",
       "visibility": "private",
-      "description": "Lenguaje específico de dominio para redes IPv4 y VLSM con análisis léxico, sintáctico y semántico, generación de triplos, optimización local y código objeto x86-64.",
+      "description": "DSL de redes IPv4/VLSM con análisis léxico, sintáctico y semántico, triplos, optimización local, código objeto x86-64 y ejecución nativa.",
       "featured": false,
       "card": {
         "variant": "standard",
@@ -304,7 +304,7 @@
         "badges": [
           "Python",
           "PySide6",
-          "v1.4.0"
+          "v1.4.1"
         ]
       },
       "links": [
@@ -318,7 +318,7 @@
         {
           "id": "download",
           "label": "Descargar",
-          "url": "https://github.com/RobDev512/TecNet-Finder/releases/download/v1.4.0/TecNet.Finder.1.4.0.Setup.exe",
+          "url": "https://github.com/RobDev512/TecNet-Finder/releases/download/v1.4.1/TecNet.Finder.1.4.1.Setup.exe",
           "style": "secondary",
           "external": true
         },
@@ -330,12 +330,12 @@
           "external": true
         }
       ],
-      "version": "v1.4.0",
+      "version": "v1.4.1",
       "logo": {
         "src": "./assets/tecnet-finder-logo.png",
         "alt": "Logo de TecNet Finder"
       },
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-09",
       "roadmapExport": {
         "type": "markdown",
         "url": "./projects/tecnet-finder/ROADMAP.md",

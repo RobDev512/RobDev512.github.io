@@ -429,6 +429,31 @@
         }
       ],
       "precision": "day"
+    },
+    {
+      "id": "tecnet-v1-4-1",
+      "date": "2026-12-09",
+      "sequence": 10,
+      "type": "release",
+      "projectId": "tecnet-finder",
+      "title": "TecNet Finder v1.4.1 · Native Execution Update",
+      "summary": "Ejecución nativa del código objeto x86-64, resultados VLSM, ejecución externa y 1018 pruebas aprobadas.",
+      "version": "v1.4.1",
+      "featured": true,
+      "links": [
+        {
+          "label": "Ver proyecto",
+          "url": "./projects/tecnet-finder/",
+          "external": false
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/RobDev512/TecNet-Finder/releases/tag/v1.4.1",
+          "external": true
+        }
+      ],
+      "occurredAt": "2026-12-10T04:23:42Z",
+      "precision": "time"
     }
   ]
 }
