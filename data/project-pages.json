@@ -647,8 +647,8 @@
       },
       "nextRelease": {
         "kicker": "Siguiente versión",
-        "title": "v1.2.0 · Comparar mejor",
-        "text": "Réplicas en paralelo para simular más rápido, y la comparación de escenarios guardada en el modelo."
+        "title": "v1.2.0 · Comparar y decidir",
+        "text": "Señala el cuello de botella, sugiere cuántas réplicas hacen falta, dice si la diferencia entre escenarios es real y simula más rápido con réplicas en paralelo."
       },
       "footer": {
         "left": "ProModel Next · Proyecto independiente, no afiliado a ProModel Corporation",
