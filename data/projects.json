@@ -471,6 +471,69 @@
         "subtitle": "Roadmap del generador seguro de contraseñas",
         "filename": "KeyMint-Roadmap.pdf"
       }
+    },
+    {
+      "id": "promodel-next",
+      "displayOrder": 70,
+      "name": "ProModel Next",
+      "category": "desktop",
+      "subtype": "Simulador de eventos discretos",
+      "technologies": [
+        "Python",
+        "PySide6",
+        "Simulación",
+        "Windows"
+      ],
+      "status": "stable",
+      "statusDetail": "Estable · v1.1.0 publicada",
+      "visibility": "public",
+      "version": "v1.1.0",
+      "description": "Simulador de eventos discretos para Windows: filas, máquinas, operarios, montacargas y transportadores. En español, gratuito y sin internet, con animación, escenarios, costos e importación de modelos de ProModel.",
+      "featured": false,
+      "logo": {
+        "src": "./assets/promodel-next-logo.png",
+        "alt": "Logo de ProModel Next"
+      },
+      "card": {
+        "variant": "standard",
+        "eyebrow": "Escritorio · Simulación",
+        "badges": [
+          "Python",
+          "PySide6",
+          "Windows 64-bit"
+        ]
+      },
+      "links": [
+        {
+          "id": "project",
+          "label": "Ver proyecto",
+          "url": "./projects/promodel-next/",
+          "style": "primary",
+          "external": false
+        },
+        {
+          "id": "repository",
+          "label": "GitHub",
+          "url": "https://github.com/RobDev512/ProModel-Next",
+          "style": "secondary",
+          "external": true
+        },
+        {
+          "id": "release",
+          "label": "Descargar 1.1.0",
+          "url": "https://github.com/RobDev512/ProModel-Next/releases/download/v1.1.0/ProModel.Next.1.1.0.Setup.exe",
+          "style": "secondary",
+          "external": true
+        }
+      ],
+      "updatedAt": "2026-12-30",
+      "roadmapExport": {
+        "type": "markdown",
+        "url": "./projects/promodel-next/ROADMAP.md",
+        "title": "ProModel Next",
+        "subtitle": "Roadmap del simulador de eventos discretos",
+        "filename": "ProModel-Next-Roadmap.pdf"
+      }
     }
   ]
 }

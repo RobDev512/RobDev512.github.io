@@ -3161,3 +3161,13 @@ body.theme-taskpilot {
 /* =========================================================
    END TASKPILOT THEME
    ========================================================= */
+
+/* =========================================================
+   MÓVIL · SIN DESPLAZAMIENTO LATERAL
+   La órbita exterior del hero es más ancha que la pantalla.
+   ========================================================= */
+
+html,
+body {
+  overflow-x: clip;
+}

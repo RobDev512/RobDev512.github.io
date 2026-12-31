@@ -5123,6 +5123,23 @@ footer { align-items: center; }
 }
 
 
+/* ---------------------------------------------------------
+   PROMODEL NEXT
+   Indigo + coral
+   --------------------------------------------------------- */
+
+.project-card[data-project-id="promodel-next"] {
+  --card-accent: 129, 140, 248;
+  --card-accent-secondary: 251, 113, 133;
+
+  --standard-accent:
+    var(--card-accent);
+
+  --standard-accent-secondary:
+    var(--card-accent-secondary);
+}
+
+
 /* =========================================================
    TRATAMIENTO COMPARTIDO
    ========================================================= */
@@ -5131,7 +5148,8 @@ footer { align-items: center; }
 .project-card[data-project-id="labnotes"],
 .project-card[data-project-id="convertidor-archivos"],
 .project-card[data-project-id="tecnet-finder"],
-.project-card[data-project-id="taskpilot"] {
+.project-card[data-project-id="taskpilot"],
+.project-card[data-project-id="promodel-next"] {
   border-color:
     rgba(
       var(--card-accent),
@@ -5156,7 +5174,8 @@ footer { align-items: center; }
 .project-card[data-project-id="labnotes"]:hover,
 .project-card[data-project-id="convertidor-archivos"]:hover,
 .project-card[data-project-id="tecnet-finder"]:hover,
-.project-card[data-project-id="taskpilot"]:hover {
+.project-card[data-project-id="taskpilot"]:hover,
+.project-card[data-project-id="promodel-next"]:hover {
   border-color:
     rgba(
       var(--card-accent-secondary),
@@ -5187,6 +5206,9 @@ footer { align-items: center; }
 .project-type,
 
 .project-card[data-project-id="taskpilot"]
+.project-type,
+
+.project-card[data-project-id="promodel-next"]
 .project-type {
   color:
     rgb(
@@ -5213,6 +5235,9 @@ footer { align-items: center; }
 .project-version,
 
 .project-card[data-project-id="taskpilot"]
+.project-version,
+
+.project-card[data-project-id="promodel-next"]
 .project-version {
   color:
     rgb(
@@ -5235,6 +5260,9 @@ footer { align-items: center; }
 .project-visual,
 
 .project-card[data-project-id="taskpilot"]
+.project-visual,
+
+.project-card[data-project-id="promodel-next"]
 .project-visual {
   background:
     radial-gradient(
@@ -5311,6 +5339,9 @@ img,
 .project-visual img,
 
 .project-card[data-project-id="taskpilot"]
+.project-visual img,
+
+.project-card[data-project-id="promodel-next"]
 .project-visual img {
   filter:
     drop-shadow(
@@ -5337,6 +5368,9 @@ img,
 .btn-primary,
 
 .project-card[data-project-id="taskpilot"]
+.btn-primary,
+
+.project-card[data-project-id="promodel-next"]
 .btn-primary,
 
 .project-card[data-project-id="labnotes"]
@@ -5378,6 +5412,9 @@ img,
 .project-card[data-project-id="taskpilot"]
 .btn-primary:hover,
 
+.project-card[data-project-id="promodel-next"]
+.btn-primary:hover,
+
 .project-card[data-project-id="keymint"]
 .btn-primary:hover,
 
@@ -5413,6 +5450,9 @@ img,
 .btn-secondary:hover,
 
 .project-card[data-project-id="taskpilot"]
+.btn-secondary:hover,
+
+.project-card[data-project-id="promodel-next"]
 .btn-secondary:hover,
 
 .project-card[data-project-id="keymint"]
@@ -5463,7 +5503,13 @@ img,
 .project-card[data-project-id="taskpilot"]
 .project-favorite-button:hover,
 
+.project-card[data-project-id="promodel-next"]
+.project-favorite-button:hover,
+
 .project-card[data-project-id="taskpilot"]
+.project-favorite-button.is-favorite,
+
+.project-card[data-project-id="promodel-next"]
 .project-favorite-button.is-favorite {
   color:
     rgb(
@@ -5537,3 +5583,11 @@ img,
   color: #35d6ae;
 }
 
+/* =========================================================
+   VERSIÓN · Deja lugar al botón de favorito
+   ========================================================= */
+
+.project-card .project-version,
+.project-card .labnotes-version {
+  margin-right: 16px;
+}

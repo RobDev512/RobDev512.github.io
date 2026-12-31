@@ -454,6 +454,54 @@
       ],
       "occurredAt": "2026-12-10T04:23:42Z",
       "precision": "time"
+    },
+    {
+      "id": "promodel-next-v1-0-0",
+      "date": "2026-12-24",
+      "sequence": 10,
+      "type": "release",
+      "projectId": "promodel-next",
+      "title": "ProModel Next v1.0.0 · Lanzamiento oficial",
+      "summary": "Primera versión pública estable del simulador, con lienzo, animación, escenarios, importación de ProModel, manual e instalador para Windows.",
+      "version": "v1.0.0",
+      "featured": true,
+      "links": [
+        {
+          "label": "Ver proyecto",
+          "url": "./projects/promodel-next/",
+          "external": false
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/RobDev512/ProModel-Next/releases/tag/v1.0.0",
+          "external": true
+        }
+      ],
+      "precision": "day"
+    },
+    {
+      "id": "promodel-next-v1-1-0",
+      "date": "2026-12-30",
+      "sequence": 10,
+      "type": "release",
+      "projectId": "promodel-next",
+      "title": "ProModel Next v1.1.0 · Todo lo que faltaba de ProModel",
+      "summary": "Agrupar entidades, subrutinas, transportadores, costos, exportación a ProModel y variables en el lienzo; más de 1300 pruebas automatizadas.",
+      "version": "v1.1.0",
+      "featured": true,
+      "links": [
+        {
+          "label": "Ver proyecto",
+          "url": "./projects/promodel-next/",
+          "external": false
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/RobDev512/ProModel-Next/releases/tag/v1.1.0",
+          "external": true
+        }
+      ],
+      "precision": "day"
     }
   ]
 }

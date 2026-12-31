@@ -95,6 +95,16 @@ Las categorías visibles se generan automáticamente según los proyectos regist
 - Repositorio: https://github.com/RobDev512/TaskPilot-Desktop
 - Continuidad: anteriormente AutoInputR; las releases v1.3.0 y anteriores conservan ese nombre.
 
+### ProModel Next
+
+- Categoría: Desarrollo de Aplicaciones de Escritorio
+- Subtipo: Simulador de eventos discretos
+- Estado: Estable
+- Versión: v1.1.0
+- Visibilidad: Público
+- Página: https://robdev512.github.io/projects/promodel-next/
+- Repositorio: https://github.com/RobDev512/ProModel-Next
+
 ## Navegación del catálogo
 
 El hub incluye:
@@ -164,6 +174,7 @@ Actualmente:
 - `projects/convertidor-archivos/ROADMAP.md`
 - `projects/tecnet-finder/ROADMAP.md`
 - `projects/taskpilot/ROADMAP.md`
+- `projects/promodel-next/ROADMAP.md`
 
 Las páginas HTML muestran un resumen visual del roadmap y el Markdown conserva
 el detalle de versiones.
@@ -302,6 +313,7 @@ Fuentes actuales:
 - Convertidor de Archivos: `projects/convertidor-archivos/ROADMAP.md`;
 - TecNet Finder: `projects/tecnet-finder/ROADMAP.md`;
 - TaskPilot: `projects/taskpilot/ROADMAP.md`;
+- ProModel Next: `projects/promodel-next/ROADMAP.md`;
 
 El PDF es un respaldo documental; el Markdown o los datos del roadmap continúan
 siendo la fuente de verdad.
